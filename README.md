@@ -23,7 +23,7 @@ Avant l'informatique, j'ai fait un bac pro en communication visuelle et une form
 | Projet | Description | Technologies |
 |---|---|---|
 | [Portfolio](https://github.com/ephraim-anou/ephraim-anou.github.io) | Mon portfolio pour l'épreuve E5 du BTS SIO | HTML, CSS, JavaScript |
-| AutoLoc | Application de location de véhicules : modélisation et architecture N-tiers | UML, SQL |
+| [AutoLoc](https://github.com/ephraim-anou/autoloc) | Application de location de véhicules : API REST, site web et base de données (architecture N-tiers) | Java, Spring Boot, JWT, Next.js, PostgreSQL |
 | TechLine Care | Application Android réalisée en équipe de 4 (rôle : Scrum Master) | Kotlin, Jetpack Compose, API REST |
 
 Me contacter : ephraimanou@gmail.com
