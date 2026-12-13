@@ -4,7 +4,7 @@
 Avant l'informatique, j'ai fait un bac pro en communication visuelle et une formation en montage vidéo : je fais attention à ce que l'utilisateur voit autant qu'au code.
 
 - **Portfolio :** https://ephraim-anou.github.io
-- **LinkedIn :** https://www.linkedin.com/in/ephra%C3%AFm-anou-743071331
+- **LinkedIn :** https://www.linkedin.com/in/ephraim-anou
 
 ## Ce que je fais
 
